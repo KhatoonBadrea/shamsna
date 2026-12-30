@@ -1,6 +1,6 @@
 import { Outlet } from "react-router";
 import Navbar from "./Navbar";
-// import Footer from "./Footer";
+import Footer from "./Footer/Footer";
 
 function MainLayout() {
   return (
@@ -11,7 +11,7 @@ function MainLayout() {
         <Outlet />
       </main>
 
-      {/* <Footer /> */}
+      <Footer />
     </div>
   );
 }
