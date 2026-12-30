@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  font-family: "Tajawal", sans-serif;
+  color: #263746;
+  background: #f8f8f2;
+  direction: rtl;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+.site-container {
+  width: calc(100% - 48px);
+  max-width: 1200px;
+  margin-inline: auto;
+}
+
+/* Center section headings and their supporting copy; the hero has no section header. */
+.section-header,
+main section header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.site-container > h1,
+.site-container > h2,
+.site-container > h1 + p,
+.site-container > h2 + p {
+  margin-inline: auto;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .site-container {
+    width: calc(100% - 36px);
+  }
+}
+
+@media (max-width: 480px) {
+  .site-container {
+    width: calc(100% - 32px);
+  }
+}
